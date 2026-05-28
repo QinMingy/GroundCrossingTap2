@@ -1,0 +1,35 @@
+# ===== Engine & Build =====
+.build/
+dist/
+.tmp/
+logs/
+
+# ===== AI & Tool Config =====
+.cli/
+.agent/
+.emmylua/
+.claude/
+.codex/
+.cursor/
+.gemini/
+
+# ===== Engine Knowledge (read-only, not user code) =====
+engine-docs/
+examples/
+templates/
+urhox-libs/
+schemas/
+prompts/
+lua-tools/
+skills/
+tools/
+
+# ===== Dependencies =====
+node_modules/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
